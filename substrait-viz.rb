@@ -5,39 +5,39 @@
 class SubstraitViz < Formula
   desc ""
   homepage "https://github.com/gabotechs/substrait-viz"
-  version "0.1.16"
+  version "0.1.17"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.16/substrait-viz_Darwin_x86_64.tar.gz"
-      sha256 "ff894d85633803fce2d545274d6b354742729d276d4ef3e9b93981f29e0cdfec"
+      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.17/substrait-viz_Darwin_x86_64.tar.gz"
+      sha256 "80ae9c39361dc1dbb3ea897c771df0f65e8d83de53eb338d5d52e7237f959c93"
 
-      def install
+      define_method(:install) do
         bin.install "substrait-viz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.16/substrait-viz_Darwin_arm64.tar.gz"
-      sha256 "48b42295ae7b2bf5df83e09ba2abaa5076e3d6989a70fc56071a4869e5ad0586"
+      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.17/substrait-viz_Darwin_arm64.tar.gz"
+      sha256 "8efc4306c805c2d536e27bf76b8d2db865613d469655b896a29d654593f7d574"
 
-      def install
+      define_method(:install) do
         bin.install "substrait-viz"
       end
     end
   end
 
   on_linux do
-    if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.16/substrait-viz_Linux_x86_64.tar.gz"
-      sha256 "d93187ca6e684a13098c906891a489ed2868a13b488d88a35979afae826a7dff"
-      def install
+    if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
+      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.17/substrait-viz_Linux_x86_64.tar.gz"
+      sha256 "7ae42ceb9a8a6fe145fd05a707ec155176ee1e77e32b8fdd2a1e80b49882dbda"
+      define_method(:install) do
         bin.install "substrait-viz"
       end
     end
-    if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.16/substrait-viz_Linux_arm64.tar.gz"
-      sha256 "bd1cf702bfb557c9ea026b4248527164846c182a483c7dd3284257b4ebcc90c0"
-      def install
+    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
+      url "https://github.com/gabotechs/substrait-viz/releases/download/v0.1.17/substrait-viz_Linux_arm64.tar.gz"
+      sha256 "67daf92e78061e10f067846b682b6c02d9aff0eb4409ea8866ca385f8791bb8b"
+      define_method(:install) do
         bin.install "substrait-viz"
       end
     end
