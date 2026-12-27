@@ -5,20 +5,20 @@
 class DepTree < Formula
   desc ""
   homepage "https://github.com/gabotechs/dep-tree"
-  version "0.25.1"
+  version "0.26.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gabotechs/dep-tree/releases/download/v0.25.1/dep-tree_0.25.1_darwin_amd64.tar.gz"
-      sha256 "1ad9316368535575b1c2d8690f4aac40e8eb64341e45d327e510058ad835ad99"
+      url "https://github.com/gabotechs/dep-tree/releases/download/v0.26.0/dep-tree_0.26.0_darwin_amd64.tar.gz"
+      sha256 "78c74cf6ad4cb90c119485e9526434c256cb7bbe308c995464ec2154b8e1fbf3"
 
       define_method(:install) do
         bin.install "dep-tree"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gabotechs/dep-tree/releases/download/v0.25.1/dep-tree_0.25.1_darwin_arm64.tar.gz"
-      sha256 "8162682ef173a373ce506b2a37354695e17bbf9769bd5b3acc53f8f2b6dc779a"
+      url "https://github.com/gabotechs/dep-tree/releases/download/v0.26.0/dep-tree_0.26.0_darwin_arm64.tar.gz"
+      sha256 "1b793a2ecb963d68c8e9417b12d3bce696b32a367f0863768bdb96e44c30ba78"
 
       define_method(:install) do
         bin.install "dep-tree"
@@ -28,15 +28,15 @@ class DepTree < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gabotechs/dep-tree/releases/download/v0.25.1/dep-tree_0.25.1_linux_amd64.tar.gz"
-      sha256 "7fd133b399af78e072368529ca1c7337042d15c7602e9d53a16481de1aef2b6a"
+      url "https://github.com/gabotechs/dep-tree/releases/download/v0.26.0/dep-tree_0.26.0_linux_amd64.tar.gz"
+      sha256 "c29d417a5fc0c4ad2ced7ff279dc621b38f24d90f67c96293a42783bc21f7dac"
       define_method(:install) do
         bin.install "dep-tree"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gabotechs/dep-tree/releases/download/v0.25.1/dep-tree_0.25.1_linux_arm64.tar.gz"
-      sha256 "aa6057f3011a49762a880b39d51380d4c7f82b81796b6b5cfdbb8cefea50389d"
+      url "https://github.com/gabotechs/dep-tree/releases/download/v0.26.0/dep-tree_0.26.0_linux_arm64.tar.gz"
+      sha256 "12b9748876197947a3652170122f5545cf93f9ff0a2dc4748a565ef9995f6c66"
       define_method(:install) do
         bin.install "dep-tree"
       end
